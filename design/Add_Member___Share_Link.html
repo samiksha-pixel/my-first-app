@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Member &amp; Share Link — PingPal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2becaf05fc3170f5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crisp-white': '#FFFFFF',
+        'off-white': '#F8FAFC',
+        'sky-blue': '#DBEAFE',
+        'periwinkle': '#3B82F6',
+        'bubblegum-pink': '#F472B6',
+        'coral-pink': '#EC4899',
+        'bubblegum-tint': '#FFECF1',
+        'bubblegum-ink': '#3E0022',
+        'sky-ink': '#001A42',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#005AC2',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#001A42',
+        'light-secondary': '#B4136D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E4',
+        'light-on-secondary-container': '#3E0022',
+        'light-tertiary': '#3A4858',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#191C1E',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF1F3',
+        'light-surface-container': '#E9F1FF',
+        'light-on-surface-variant': '#424754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#DEE2F2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'code': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-lg': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col justify-between relative overflow-hidden">
+
+    <!-- Background Dashboard Context (Dimmed behind Bottom Sheet) -->
+    <div aria-hidden="true" class="flex flex-col opacity-40 pointer-events-none select-none">
+      <header class="bg-sky-blue text-sky-ink px-page-margin pt-section pb-gutter-xl rounded-b-2xl flex items-center justify-between">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-headline-lg text-sky-ink" data-design-text-token="headline-lg">Daily Essentials</span>
+          <span class="font-body text-body-sm text-sky-ink tabular-nums" data-design-text-token="body-sm">3 members · 4 tasks left</span>
+        </div>
+        <div class="flex items-center -space-x-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt" alt class="w-9 h-9 rounded-full object-cover ring-2 ring-crisp-white" data-stitch-original-src="908d9330efee7467===../../images/avatar_maya.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAz5d2HOvgObiFfYXbMB3L30ILV6yVL9ChwIfa5E4PPMQXqocbxrivQoLGlLlVkTaU7pSzRikSyYXTB9J_3HkktWd65xawsR_zgTO-zEli7qY5QmyLaZP_WX9Kp0F0ctFsgHLwuvdPnCUr1qDt5-XAC9_0l5vyh3yssSUBautJkk6CGAIP2V1wquckoJPk692cj7lMhO4fTBIViGkeG3sAD1Y-N5W2blRSBir0HlOERKjhIpyQ" alt class="w-9 h-9 rounded-full object-cover ring-2 ring-crisp-white" data-stitch-original-src="b9d28625c4a8d190===../../images/avatar_leo.jpg">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgLPPT_e6NRctU1TvgzbfrGgxDml-t7umaIUOflHRij0d0CCSDbjt8xT0GhMSvL42SRAT87LQOzlFgrFeQOlA_HGzIMawMRNj3SBor5eLfZ53MnQKjHa1xQ7qdbMSoe5KFB3Hk2Ut23032JAybVQwNF3YJYvou_tkyyd4hVdThK1YKHAuXK4FqC3ktvFn1qEqf27IGDF7SZNdTY-EqFtQZDIHgtWNoI7WbN7Ra3SBpphmEUH0" alt class="w-9 h-9 rounded-full object-cover ring-2 ring-crisp-white" data-stitch-original-src="aab406f6a8fa0580===../../images/avatar_sam.jpg">
+        </div>
+      </header>
+      <div class="px-page-margin pt-section flex flex-col gap-gutter-md">
+        <div class="p-gutter-lg rounded-xl bg-crisp-white flex items-center justify-between">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pick up prescription</span>
+          <span class="px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm" data-design-text-token="label-sm">Ping</span>
+        </div>
+        <div class="p-gutter-lg rounded-xl bg-crisp-white flex items-center justify-between">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Drop off dry cleaning</span>
+          <span class="px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm" data-design-text-token="label-sm">Ping</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrim -->
+    <div class="absolute inset-0 bg-sky-ink/35 z-10" aria-hidden="true"></div>
+
+    <!-- Bottom Sheet Modal -->
+    <section role="dialog" aria-modal="true" aria-label="Add Task or Watcher" class="relative z-20 mt-auto bg-crisp-white rounded-t-2xl px-page-margin pt-gutter-md pb-section shadow-[0_-12px_32px_-4px_rgba(15,23,42,0.16)] flex flex-col gap-gutter-xl">
+      <!-- Drag Handle -->
+      <div class="w-10 h-1.5 rounded-full bg-light-outline-variant mx-auto" aria-hidden="true"></div>
+
+      <!-- Modal Header & Close -->
+      <div class="flex items-center justify-between gap-gutter-md">
+        <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Invite &amp; Add</h1>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close modal" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-crisp-white text-light-primary border border-light-outline-variant shadow-sm hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Tabs: Add Task | Add Person / Watcher -->
+      <div class="grid grid-cols-2 p-gutter-xs rounded-lg bg-light-surface-container-low" role="tablist" aria-label="Sheet mode">
+        <button id="sheet-tab-task" type="button" role="tab" aria-selected="false" onclick="switchSheetTab(&#39;task&#39;)" class="py-gutter-sm px-gutter-sm rounded-sm text-light-on-surface-variant transition-colors duration-state-change">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Add Task</span>
+        </button>
+        <button id="sheet-tab-watcher" type="button" role="tab" aria-selected="true" onclick="switchSheetTab(&#39;watcher&#39;)" class="py-gutter-sm px-gutter-sm rounded-sm bg-crisp-white text-light-on-surface shadow-sm transition-colors duration-state-change">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Add Person / Watcher</span>
+        </button>
+      </div>
+
+      <!-- Panel: Add Person / Watcher -->
+      <div id="panel-watcher" class="flex flex-col gap-gutter-lg">
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Send this link or code to a friend so they can ping you—no login required!
+        </p>
+
+        <!-- Bold 6-Digit Referral Code -->
+        <div class="p-gutter-lg rounded-xl bg-sky-blue text-sky-ink flex flex-col items-center gap-gutter-xs">
+          <span class="font-label text-label-sm text-sky-ink" data-design-text-token="label-sm">6-Digit Referral Code</span>
+          <span class="font-code text-code-lg text-sky-ink tabular-nums" data-design-text-token="code-lg">849 201</span>
+        </div>
+
+        <!-- Copyable Invite Link -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Invite Link</span>
+          <div class="flex items-center justify-between gap-gutter-sm p-gutter-sm pl-gutter-lg rounded-md bg-light-surface border border-light-outline-variant">
+            <span class="font-body text-body-md text-light-on-surface truncate" data-design-text-token="body-md">pingpal.app/join/849201</span>
+            <button type="button" onclick="copyLink(this)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-sm bg-sky-blue text-sky-ink shrink-0 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Copy</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Share Link Primary Action -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full py-gutter-md px-gutter-xl rounded-xl bg-light-primary text-light-on-primary shadow-sm flex items-center justify-center gap-gutter-sm transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">ios_share</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Share Link</span>
+        </button>
+      </div>
+
+      <!-- Panel: Add Task (Hidden by default) -->
+      <form id="panel-task" class="flex flex-col gap-gutter-lg" hidden onsubmit="event.preventDefault();">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Task title</span>
+          <input type="text" placeholder="e.g. Call dentist before 3 PM" class="w-full px-gutter-lg py-gutter-md rounded-md bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-periwinkle focus:ring-2 focus:ring-sky-blue focus:outline-none">
+        </label>
+
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Due time</span>
+          <input type="text" placeholder="Today, 3:00 PM" class="w-full px-gutter-lg py-gutter-md rounded-md bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-periwinkle focus:ring-2 focus:ring-sky-blue focus:outline-none">
+        </label>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full py-gutter-md px-gutter-xl rounded-xl bg-light-secondary text-light-on-secondary shadow-sm flex items-center justify-center gap-gutter-sm transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_task</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Add Task</span>
+        </button>
+      </form>
+
+    </section>
+
+  </div>
+
+  <script>
+    function switchSheetTab(tab) {
+      const taskTab = document.getElementById('sheet-tab-task');
+      const watcherTab = document.getElementById('sheet-tab-watcher');
+      const taskPanel = document.getElementById('panel-task');
+      const watcherPanel = document.getElementById('panel-watcher');
+      if (tab === 'task') {
+        taskTab.classList.add('bg-crisp-white', 'text-light-on-surface', 'shadow-sm');
+        taskTab.classList.remove('text-light-on-surface-variant');
+        taskTab.setAttribute('aria-selected', 'true');
+        watcherTab.classList.remove('bg-crisp-white', 'text-light-on-surface', 'shadow-sm');
+        watcherTab.classList.add('text-light-on-surface-variant');
+        watcherTab.setAttribute('aria-selected', 'false');
+        taskPanel.hidden = false;
+        watcherPanel.hidden = true;
+      } else {
+        watcherTab.classList.add('bg-crisp-white', 'text-light-on-surface', 'shadow-sm');
+        watcherTab.classList.remove('text-light-on-surface-variant');
+        watcherTab.setAttribute('aria-selected', 'true');
+        taskTab.classList.remove('bg-crisp-white', 'text-light-on-surface', 'shadow-sm');
+        taskTab.classList.add('text-light-on-surface-variant');
+        taskTab.setAttribute('aria-selected', 'false');
+        watcherPanel.hidden = false;
+        taskPanel.hidden = true;
+      }
+    }
+    function copyLink(btn) {
+      const label = btn.querySelector('[data-design-text-token="label-sm"]');
+      label.textContent = 'Copied!';
+      setTimeout(() => { label.textContent = 'Copy'; }, 1800);
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "PingPal",
+  "description": "Friendly nudges so no one forgets. A lightweight shared to-do list and friendly ping reminder app for 2-3 members and guest watchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

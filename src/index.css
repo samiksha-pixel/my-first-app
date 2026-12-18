@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crisp-white: #FFFFFF;
+  --color-off-white: #F8FAFC;
+  --color-sky-blue: #DBEAFE;
+  --color-periwinkle: #3B82F6;
+  --color-bubblegum-pink: #F472B6;
+  --color-coral-pink: #EC4899;
+  --color-bubblegum-tint: #FFECF1;
+  --color-bubblegum-ink: #3E0022;
+  --color-sky-ink: #001A42;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+
+  --color-light-primary: #005AC2;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #DBEAFE;
+  --color-light-on-primary-container: #001A42;
+  --color-light-secondary: #B4136D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFD9E4;
+  --color-light-on-secondary-container: #3E0022;
+  --color-light-tertiary: #3A4858;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-surface: #F8FAFC;
+  --color-light-on-surface: #191C1E;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EFF1F3;
+  --color-light-surface-container: #E9F1FF;
+  --color-light-on-surface-variant: #424754;
+  --color-light-outline: #727785;
+  --color-light-outline-variant: #DEE2F2;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Rubik", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-code: "Source Code Pro", monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    overscroll-behavior-y: contain;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+@keyframes slideDownBanner {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-banner-in {
+  animation: slideDownBanner 240ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 240ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-banner-in,
+  .animate-sheet-up {
+    animation: none !important;
+  }
+}

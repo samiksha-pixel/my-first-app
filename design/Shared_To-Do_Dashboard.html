@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shared To-Do Dashboard — PingPal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2becaf05fc3170f5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crisp-white': '#FFFFFF',
+        'off-white': '#F8FAFC',
+        'sky-blue': '#DBEAFE',
+        'periwinkle': '#3B82F6',
+        'bubblegum-pink': '#F472B6',
+        'coral-pink': '#EC4899',
+        'bubblegum-tint': '#FFECF1',
+        'bubblegum-ink': '#3E0022',
+        'sky-ink': '#001A42',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#005AC2',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#001A42',
+        'light-secondary': '#B4136D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E4',
+        'light-on-secondary-container': '#3E0022',
+        'light-tertiary': '#3A4858',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#191C1E',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF1F3',
+        'light-surface-container': '#E9F1FF',
+        'light-on-surface-variant': '#424754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#DEE2F2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'code': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-lg': ['24px', { lineHeight: '32px', letterSpacing: '4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Top Soft Blue Header -->
+    <header class="bg-sky-blue text-sky-ink px-page-margin pt-section pb-gutter-xl rounded-b-2xl shadow-[0_6px_20px_-4px_rgba(59,130,246,0.14)] flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs min-w-0">
+          <h1 class="font-headline text-headline-lg text-sky-ink" data-design-text-token="headline-lg">Daily Essentials</h1>
+          <p class="font-body text-body-sm text-sky-ink tabular-nums" data-design-text-token="body-sm">
+            3 members · 4 tasks left today
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- Overlapping Member Avatars -->
+          <div class="flex items-center -space-x-2" aria-label="Online members: Maya, Leo, Sam">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt" alt="Maya" class="w-9 h-9 rounded-full object-cover ring-2 ring-crisp-white" data-stitch-original-src="908d9330efee7467===../../images/avatar_maya.jpg">
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Maya online" class="inline-block w-2.5 h-2.5 rounded-full bg-success ring-2 ring-crisp-white absolute bottom-0 right-0"></span>
+            </div>
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAz5d2HOvgObiFfYXbMB3L30ILV6yVL9ChwIfa5E4PPMQXqocbxrivQoLGlLlVkTaU7pSzRikSyYXTB9J_3HkktWd65xawsR_zgTO-zEli7qY5QmyLaZP_WX9Kp0F0ctFsgHLwuvdPnCUr1qDt5-XAC9_0l5vyh3yssSUBautJkk6CGAIP2V1wquckoJPk692cj7lMhO4fTBIViGkeG3sAD1Y-N5W2blRSBir0HlOERKjhIpyQ" alt="Leo" class="w-9 h-9 rounded-full object-cover ring-2 ring-crisp-white" data-stitch-original-src="b9d28625c4a8d190===../../images/avatar_leo.jpg">
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Leo online" class="inline-block w-2.5 h-2.5 rounded-full bg-success ring-2 ring-crisp-white absolute bottom-0 right-0"></span>
+            </div>
+            <div class="relative">
+              <span role="img" aria-label="Sam (Guest Watcher)" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant ring-2 ring-crisp-white flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Share / Invite Icon Button -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Share or invite member" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-crisp-white text-light-primary shadow-sm transition-transform duration-state-change ease-state-change hover:bg-light-surface-container active:scale-95">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+          </button>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- Task List Area -->
+    <main class="px-page-margin pt-section flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Today&#39;s Tasks</h2>
+        <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">1 / 5 done</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md" id="task-list">
+
+        <!-- Task Card 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-xl bg-crisp-white text-light-on-surface shadow-[0_4px_16px_-2px_rgba(59,130,246,0.08)] flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <button type="button" onclick="toggleTask(this)" aria-label="Mark Pick up prescription as done" class="w-6 h-6 rounded-sm border-2 border-periwinkle flex items-center justify-center shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px] text-crisp-white hidden" aria-hidden="true">check</span>
+            </button>
+            <div class="min-w-0 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pick up prescription</h3>
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt" alt="Assigned to Maya" class="w-5 h-5 rounded-full object-cover" data-stitch-original-src="908d9330efee7467===../../images/avatar_maya.jpg">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Maya · 5:00 PM</span>
+              </div>
+            </div>
+          </div>
+          <button data-component-id="button-ping" data-component-type="button" data-component-variant="secondary" type="button" onclick="pingTask(this)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary shadow-sm shrink-0 transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">notifications_active</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Ping</span>
+          </button>
+        </article>
+
+        <!-- Task Card 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-xl bg-crisp-white text-light-on-surface shadow-[0_4px_16px_-2px_rgba(59,130,246,0.08)] flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <button type="button" onclick="toggleTask(this)" aria-label="Mark Drop off dry cleaning as done" class="w-6 h-6 rounded-sm border-2 border-periwinkle flex items-center justify-center shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px] text-crisp-white hidden" aria-hidden="true">check</span>
+            </button>
+            <div class="min-w-0 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Drop off dry cleaning</h3>
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAz5d2HOvgObiFfYXbMB3L30ILV6yVL9ChwIfa5E4PPMQXqocbxrivQoLGlLlVkTaU7pSzRikSyYXTB9J_3HkktWd65xawsR_zgTO-zEli7qY5QmyLaZP_WX9Kp0F0ctFsgHLwuvdPnCUr1qDt5-XAC9_0l5vyh3yssSUBautJkk6CGAIP2V1wquckoJPk692cj7lMhO4fTBIViGkeG3sAD1Y-N5W2blRSBir0HlOERKjhIpyQ" alt="Assigned to Leo" class="w-5 h-5 rounded-full object-cover" data-stitch-original-src="b9d28625c4a8d190===../../images/avatar_leo.jpg">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Leo · 6:30 PM</span>
+              </div>
+            </div>
+          </div>
+          <button data-component-id="button-ping" data-component-type="button" data-component-variant="secondary" type="button" onclick="pingTask(this)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary shadow-sm shrink-0 transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">notifications_active</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Ping</span>
+          </button>
+        </article>
+
+        <!-- Task Card 3 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-xl bg-crisp-white text-light-on-surface shadow-[0_4px_16px_-2px_rgba(59,130,246,0.08)] flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <button type="button" onclick="toggleTask(this)" aria-label="Mark Pay electricity bill as done" class="w-6 h-6 rounded-sm border-2 border-periwinkle flex items-center justify-center shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px] text-crisp-white hidden" aria-hidden="true">check</span>
+            </button>
+            <div class="min-w-0 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pay electricity bill</h3>
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt" alt="Assigned to Maya" class="w-5 h-5 rounded-full object-cover" data-stitch-original-src="908d9330efee7467===../../images/avatar_maya.jpg">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Maya · 8:00 PM</span>
+              </div>
+            </div>
+          </div>
+          <button data-component-id="button-ping" data-component-type="button" data-component-variant="secondary" type="button" onclick="pingTask(this)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary shadow-sm shrink-0 transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">notifications_active</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Ping</span>
+          </button>
+        </article>
+
+        <!-- Task Card 4 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-xl bg-crisp-white text-light-on-surface shadow-[0_4px_16px_-2px_rgba(59,130,246,0.08)] flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <button type="button" onclick="toggleTask(this)" aria-label="Mark Water balcony plants as done" class="w-6 h-6 rounded-sm border-2 border-periwinkle flex items-center justify-center shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px] text-crisp-white hidden" aria-hidden="true">check</span>
+            </button>
+            <div class="min-w-0 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Water balcony plants</h3>
+              <div class="flex items-center gap-gutter-sm">
+                <span role="img" aria-label="Assigned to Sam (Guest Watcher)" class="w-5 h-5 rounded-full bg-light-surface-container-low text-light-on-surface-variant flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[13px]" aria-hidden="true">person</span>
+                </span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Sam · 8:30 PM</span>
+              </div>
+            </div>
+          </div>
+          <button data-component-id="button-ping" data-component-type="button" data-component-variant="secondary" type="button" onclick="pingTask(this)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary shadow-sm shrink-0 transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">notifications_active</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Ping</span>
+          </button>
+        </article>
+
+        <!-- Task Card 5 (Completed) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-xl bg-light-secondary text-light-on-secondary shadow-[0_4px_16px_-2px_rgba(236,72,153,0.22)] flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <button type="button" onclick="toggleTask(this)" aria-label="Mark Take morning vitamins as undone" class="w-6 h-6 rounded-sm bg-crisp-white border-2 border-crisp-white flex items-center justify-center shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">check</span>
+            </button>
+            <div class="min-w-0 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-secondary" data-design-text-token="title-md">Take morning vitamins</h3>
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt" alt="Assigned to Maya" class="w-5 h-5 rounded-full object-cover ring-1 ring-crisp-white" data-stitch-original-src="908d9330efee7467===../../images/avatar_maya.jpg">
+                <span class="font-body text-body-sm text-light-on-secondary tabular-nums" data-design-text-token="body-sm">Maya · Done at 8:15 AM</span>
+              </div>
+            </div>
+          </div>
+          <span class="font-label text-label-sm text-light-secondary px-gutter-sm py-gutter-xs rounded-full bg-crisp-white shrink-0" data-design-text-token="label-sm">Done</span>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- Floating Action Button (+ Add) -->
+    <div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-full max-w-[390px] px-page-margin flex justify-center pointer-events-none z-20">
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="pointer-events-auto inline-flex items-center justify-center gap-gutter-sm px-8 py-gutter-lg rounded-full bg-light-secondary text-light-on-secondary shadow-[0_12px_28px_-4px_rgba(236,72,153,0.45)] transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">add</span>
+        <span class="font-title text-title-md" data-design-text-token="title-md">Add</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleTask(btn) {
+      const card = btn.closest('article');
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const title = card.querySelector('h3');
+      const meta = card.querySelector('span[data-design-text-token="body-sm"]');
+      const isChecked = !icon.classList.contains('hidden');
+      if (isChecked) {
+        icon.classList.add('hidden');
+        icon.classList.remove('text-light-secondary');
+        icon.classList.add('text-crisp-white');
+        btn.classList.remove('bg-crisp-white', 'border-crisp-white');
+        btn.classList.add('border-periwinkle');
+        card.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+        card.classList.add('bg-crisp-white', 'text-light-on-surface');
+        title.classList.remove('text-light-on-secondary');
+        title.classList.add('text-light-on-surface');
+        if (meta) {
+          meta.classList.remove('text-light-on-secondary');
+          meta.classList.add('text-light-on-surface-variant');
+        }
+      } else {
+        icon.classList.remove('hidden', 'text-crisp-white');
+        icon.classList.add('text-light-secondary');
+        btn.classList.remove('border-periwinkle');
+        btn.classList.add('bg-crisp-white', 'border-crisp-white');
+        card.classList.remove('bg-crisp-white', 'bg-light-surface-container-low', 'text-light-on-surface', 'text-light-on-surface-variant');
+        card.classList.add('bg-light-secondary', 'text-light-on-secondary');
+        title.classList.remove('text-light-on-surface', 'text-light-on-surface-variant', 'line-through');
+        title.classList.add('text-light-on-secondary');
+        if (meta) {
+          meta.classList.remove('text-light-on-surface-variant');
+          meta.classList.add('text-light-on-secondary');
+        }
+      }
+    }
+    function pingTask(btn) {
+      const label = btn.querySelector('[data-design-text-token="label-sm"]');
+      label.textContent = 'Pinged!';
+      setTimeout(() => { label.textContent = 'Ping'; }, 1800);
+    }
+  </script>
+
+
+</body></html>

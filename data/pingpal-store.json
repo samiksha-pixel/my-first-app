@@ -1,0 +1,315 @@
+{
+  "lists": [
+    {
+      "id": "list-daily-essentials",
+      "title": "Daily Essentials",
+      "code": "849201",
+      "members": [
+        {
+          "id": "user-maya",
+          "name": "Maya",
+          "email": "maya@example.com",
+          "role": "member",
+          "avatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "online": false
+        },
+        {
+          "id": "user-leo",
+          "name": "Leo",
+          "email": "leo@example.com",
+          "role": "member",
+          "avatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrAz5d2HOvgObiFfYXbMB3L30ILV6yVL9ChwIfa5E4PPMQXqocbxrivQoLGlLlVkTaU7pSzRikSyYXTB9J_3HkktWd65xawsR_zgTO-zEli7qY5QmyLaZP_WX9Kp0F0ctFsgHLwuvdPnCUr1qDt5-XAC9_0l5vyh3yssSUBautJkk6CGAIP2V1wquckoJPk692cj7lMhO4fTBIViGkeG3sAD1Y-N5W2blRSBir0HlOERKjhIpyQ",
+          "online": false
+        },
+        {
+          "id": "watcher-sam",
+          "name": "Sam",
+          "role": "member",
+          "online": false
+        },
+        {
+          "id": "watcher-5286e6",
+          "name": "samiksha",
+          "role": "member",
+          "online": false
+        },
+        {
+          "id": "member-ab054c77",
+          "name": "Alex",
+          "role": "member",
+          "online": true
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-67963d2d",
+          "listId": "list-daily-essentials",
+          "title": "jjgjgjg",
+          "dueTime": "Today, 3:00 PM",
+          "assigneeId": "watcher-5286e6",
+          "assigneeName": "samiksha",
+          "assigneeRole": "watcher",
+          "completed": false,
+          "pingCount": 0,
+          "createdAt": 1797588402768
+        },
+        {
+          "id": "task-1",
+          "listId": "list-daily-essentials",
+          "title": "Pick up prescription",
+          "dueTime": "5:00 PM",
+          "assigneeId": "user-maya",
+          "assigneeName": "Maya",
+          "assigneeAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "assigneeRole": "member",
+          "completed": true,
+          "pingCount": 12,
+          "createdAt": 1797587931127,
+          "lastPingedBy": "samiksha",
+          "lastPingedAt": "Just now",
+          "completedAt": "Done at 10:07 AM"
+        },
+        {
+          "id": "task-2",
+          "listId": "list-daily-essentials",
+          "title": "Drop off dry cleaning",
+          "dueTime": "6:30 PM",
+          "assigneeId": "user-leo",
+          "assigneeName": "Leo",
+          "assigneeAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrAz5d2HOvgObiFfYXbMB3L30ILV6yVL9ChwIfa5E4PPMQXqocbxrivQoLGlLlVkTaU7pSzRikSyYXTB9J_3HkktWd65xawsR_zgTO-zEli7qY5QmyLaZP_WX9Kp0F0ctFsgHLwuvdPnCUr1qDt5-XAC9_0l5vyh3yssSUBautJkk6CGAIP2V1wquckoJPk692cj7lMhO4fTBIViGkeG3sAD1Y-N5W2blRSBir0HlOERKjhIpyQ",
+          "assigneeRole": "member",
+          "completed": true,
+          "pingCount": 3,
+          "createdAt": 1797588031127,
+          "lastPingedBy": "samiksha",
+          "lastPingedAt": "Just now",
+          "completedAt": "Done at 10:07 AM"
+        },
+        {
+          "id": "task-3",
+          "listId": "list-daily-essentials",
+          "title": "Pay electricity bill",
+          "dueTime": "8:00 PM",
+          "assigneeId": "user-maya",
+          "assigneeName": "Maya",
+          "assigneeAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "assigneeRole": "member",
+          "completed": false,
+          "pingCount": 0,
+          "createdAt": 1797588131127
+        },
+        {
+          "id": "task-4",
+          "listId": "list-daily-essentials",
+          "title": "Water balcony plants",
+          "dueTime": "8:30 PM",
+          "assigneeId": "watcher-sam",
+          "assigneeName": "Sam",
+          "assigneeRole": "watcher",
+          "completed": false,
+          "pingCount": 0,
+          "createdAt": 1797588231127
+        },
+        {
+          "id": "task-5",
+          "listId": "list-daily-essentials",
+          "title": "Take morning vitamins",
+          "dueTime": "8:15 AM",
+          "assigneeId": "user-maya",
+          "assigneeName": "Maya",
+          "assigneeAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "assigneeRole": "member",
+          "completed": true,
+          "completedAt": "Done at 8:15 AM",
+          "pingCount": 0,
+          "createdAt": 1797587831127
+        }
+      ],
+      "activePings": [
+        {
+          "id": "ping-29f8a9a8",
+          "listId": "list-daily-essentials",
+          "taskId": "task-2",
+          "taskTitle": "Drop off dry cleaning",
+          "taskDueTime": "6:30 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588423169,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-1bdaee6e",
+          "listId": "list-daily-essentials",
+          "taskId": "task-2",
+          "taskTitle": "Drop off dry cleaning",
+          "taskDueTime": "6:30 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588422993,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-9fc3c8eb",
+          "listId": "list-daily-essentials",
+          "taskId": "task-2",
+          "taskTitle": "Drop off dry cleaning",
+          "taskDueTime": "6:30 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588421524,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-0b9f8f12",
+          "listId": "list-daily-essentials",
+          "taskId": "task-1",
+          "taskTitle": "Pick up prescription",
+          "taskDueTime": "5:00 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588420164,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-82b4c56b",
+          "listId": "list-daily-essentials",
+          "taskId": "task-1",
+          "taskTitle": "Pick up prescription",
+          "taskDueTime": "5:00 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588420005,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-235b6cae",
+          "listId": "list-daily-essentials",
+          "taskId": "task-1",
+          "taskTitle": "Pick up prescription",
+          "taskDueTime": "5:00 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588419831,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-91719263",
+          "listId": "list-daily-essentials",
+          "taskId": "task-1",
+          "taskTitle": "Pick up prescription",
+          "taskDueTime": "5:00 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588419688,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-42167fed",
+          "listId": "list-daily-essentials",
+          "taskId": "task-1",
+          "taskTitle": "Pick up prescription",
+          "taskDueTime": "5:00 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588419520,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-1f8da564",
+          "listId": "list-daily-essentials",
+          "taskId": "task-1",
+          "taskTitle": "Pick up prescription",
+          "taskDueTime": "5:00 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588419370,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        },
+        {
+          "id": "ping-0a562d6d",
+          "listId": "list-daily-essentials",
+          "taskId": "task-1",
+          "taskTitle": "Pick up prescription",
+          "taskDueTime": "5:00 PM",
+          "senderId": "watcher-5286e6",
+          "senderName": "samiksha",
+          "senderAvatarUrl": "https://lh3.googleusercontent.com/aida/ALJJyrARCRvO-R9f30nzpCJx_8PEIuxK-UVJn3BT3_lGei05Fbo_1phP7Gadr5EG8RRpQ_UGdrOGQXO5Pb_0bW4Mr9b2bc9R05_BMNeOqmb-P7C4OPLOZS0cb5S31w2ogwNtUID7jTlKuTPhMdgLsEj6Za8txGzxbQ239FUkffQRKp2VscRBjqmqzHWI2TM8rKahttE2P5hvfnt78p4hCu1ShLM31lPYyN6YVuOxsYwDt2I0RQFPn2nt",
+          "createdAt": 1797588419197,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        }
+      ]
+    },
+    {
+      "id": "list-f4c8943d",
+      "title": "Evening Targets",
+      "code": "206535",
+      "members": [
+        {
+          "id": "member-5b2c0291",
+          "name": "Alex",
+          "role": "member",
+          "online": false
+        },
+        {
+          "id": "member-e8ef5b96",
+          "name": "Priya",
+          "role": "member",
+          "online": false
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-fa3f3b3a",
+          "listId": "list-f4c8943d",
+          "title": "Study Chapter 4",
+          "dueTime": "Today, 3:00 PM",
+          "assigneeId": "member-5b2c0291",
+          "assigneeName": "Alex",
+          "assigneeRole": "member",
+          "completed": true,
+          "pingCount": 1,
+          "createdAt": 1797595988990,
+          "lastPingedBy": "Priya",
+          "lastPingedAt": "Just now",
+          "completedAt": "Done at 12:13 PM"
+        }
+      ],
+      "activePings": [
+        {
+          "id": "ping-324e2010",
+          "listId": "list-f4c8943d",
+          "taskId": "task-fa3f3b3a",
+          "taskTitle": "Study Chapter 4",
+          "taskDueTime": "Today, 3:00 PM",
+          "targetAssigneeId": "member-5b2c0291",
+          "targetAssigneeName": "Alex",
+          "senderId": "member-e8ef5b96",
+          "senderName": "Priya",
+          "senderRole": "member",
+          "createdAt": 1797595990115,
+          "timeLabel": "Just now",
+          "acknowledged": true
+        }
+      ]
+    }
+  ]
+}
